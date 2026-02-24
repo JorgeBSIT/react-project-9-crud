@@ -27,7 +27,7 @@ function Home() {
 
         <div>
             <button>
-                <Link to="/Create">Add+</Link>
+                <Link to="/Create">Create</Link>
             </button>
         </div>
 
@@ -56,7 +56,9 @@ function Home() {
                                     <Link to={`/read/${data.id}`}>
                                         <button>Read</button>
                                     </Link>
-                                    <button>Edit</button>
+                                    <Link to={`/update/${data.id}`}>
+                                        <button>Update</button>
+                                    </Link>
                                     <button>Delete</button>
                                 </td>
                             </tr>
