@@ -53,7 +53,9 @@ function Home() {
                                 <td>{data.email}</td>
                                 <td>{data.phone}</td>
                                 <td>
-                                    <button>Read</button>
+                                    <Link to={`/read/${data.id}`}>
+                                        <button>Read</button>
+                                    </Link>
                                     <button>Edit</button>
                                     <button>Delete</button>
                                 </td>

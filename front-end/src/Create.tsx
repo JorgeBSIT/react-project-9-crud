@@ -9,7 +9,6 @@ interface CreateProps {
   phone: string;
 }
 
-
 function Create() {
     const navigate = useNavigate();
     const [formData, setFormData] = useState({
@@ -48,7 +47,7 @@ function Create() {
             value={formData.name}
             onChange={handleChange}
         />
-        <br /><br />
+        <br />
 
         <input
             type="text"
@@ -57,7 +56,7 @@ function Create() {
             value={formData.course}
             onChange={handleChange}
         />
-        <br /><br />
+        <br />
 
         <input
             type="email"
@@ -66,7 +65,7 @@ function Create() {
             value={formData.email}
             onChange={handleChange}
         />
-        <br /><br />
+        <br />
 
         <input
             type="text"
@@ -75,7 +74,7 @@ function Create() {
             value={formData.phone}
             onChange={handleChange}
         />
-        <br /><br />
+        <br />
 
         <button type="submit">Save</button>
         </form>
